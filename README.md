@@ -179,7 +179,7 @@ This project was developed to explore **Python, Streamlit, NLP, resume parsing, 
 
 ### 🔗 GitHub
 
-[22rohanbisht-ally](https://github.com/22rohanbisht-ally)
+
 
 ---
 
